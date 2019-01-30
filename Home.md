@@ -24,6 +24,7 @@ Minutes:
 
 * For Bologna. Eduardo will submit an extra abstract and contact the LOC/SOC. Goals until then: have a working DB and module to query it via API. User interface can wait. 
 
+* Next meeting Wed Feb 13 17:00 (CET) 
 
 
 
