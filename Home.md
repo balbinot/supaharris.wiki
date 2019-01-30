@@ -9,6 +9,5 @@ Agenda:
 
 * Project requirements
 * Goals for Bologna (http://iausymp351.oas.inaf.it/)
- - 
 * Current data model improvements
 * Where to begin? 
