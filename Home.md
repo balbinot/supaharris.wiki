@@ -11,3 +11,4 @@ Agenda:
 * Goals for Bologna (http://iausymp351.oas.inaf.it/)
 * Current data model improvements
 * Collaboration tools
+* Better name
